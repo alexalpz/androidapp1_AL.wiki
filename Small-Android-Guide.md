@@ -19,7 +19,7 @@
 
 ***
 
-### Tips:
+### Tips
 **To type in the editor remove VIM Editor: **
 
 > Go to tools and unselevt VIM editor...
